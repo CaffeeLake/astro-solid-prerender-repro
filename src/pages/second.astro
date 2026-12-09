@@ -1,0 +1,12 @@
+---
+// A second page, to show the warning is once per prerendered page rather
+// than once per build.
+import Island from '../components/Island.jsx';
+---
+
+<html lang="en">
+	<head><title>repro 2</title></head>
+	<body>
+		<Island client:load />
+	</body>
+</html>
